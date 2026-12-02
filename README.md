@@ -26,3 +26,11 @@ Next to the switches is the two sliders and next to that is the Waveshare and th
 
 
 This is the image of the PCB editor in which I made this.
+
+## Code
+This is to be worked on.
+
+I created a basic code for the capacitive touch keys and I'll add the matrix and pots later. rought skecth:
+
+<img width="1917" height="980" alt="Screenshot 2026-12-01 185502" src="https://github.com/user-attachments/assets/b033623f-8db4-4d29-aedb-7d672cf509de" />
+
