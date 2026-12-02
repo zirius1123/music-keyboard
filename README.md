@@ -27,6 +27,11 @@ Next to the switches is the two sliders and next to that is the Waveshare and th
 
 This is the image of the PCB editor in which I made this.
 
+## Schematic
+Created a schematic in Kicad. Used a Waveshare Esp32-s3 zero for my microcontroller and added a 1x5 symbol for the capcitive touch keys
+<img width="1680" height="918" alt="Screenshot 2026-12-01 185712" src="https://github.com/user-attachments/assets/22408cf4-7f0d-4a80-8eb6-5b216d5c2182" />
+
+
 ## Code
 This is to be worked on.
 
